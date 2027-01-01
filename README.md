@@ -3,7 +3,7 @@
 **Mobile-Based Endpoint Security Monitoring and Incident Response System**
 **Software Engineering Group Project · BS Cyber Security · UET Lahore**
 
-Developed collaboratively by **[Taha Ahmad](https://github.com/tahashk7222)** and **Atta ul Islam**.
+Developed collaboratively by **[Taha Ahmad](https://github.com/tahashk7222)** and **[Atta ul Islam](https://github.com/attaghuman4)**.
 
 SentinelMesh is a small, local-first, educational security monitoring platform. A Python agent
 collects a limited amount of Windows endpoint telemetry, a FastAPI backend evaluates explicit
@@ -25,7 +25,7 @@ Android app (Kotlin/Compose) ──(login, REST polling)─────┘
 SentinelMesh is a collaborative Software Engineering group project developed at UET Lahore.
 
 - **[Taha Ahmad](https://github.com/tahashk7222)** — Project contributor
-- **Atta ul Islam** — Project contributor
+- **[Atta ul Islam](https://github.com/attaghuman4)** — Project contributor
 
 Both contributors are credited for the group project.
 
