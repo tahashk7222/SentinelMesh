@@ -1,0 +1,11 @@
+{
+  "backend_url": "http://127.0.0.1:8000",
+  "agent_token": "paste-the-token-from-enroll-device-here",
+  "process_poll_seconds": 5,
+  "startup_poll_seconds": 30,
+  "heartbeat_seconds": 30,
+  "batch_size": 50,
+  "queue_max_events": 5000,
+  "request_timeout_seconds": 10,
+  "queue_file": "queue/pending.json"
+}

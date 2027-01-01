@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only. Plain HTTP is allowed so the app can reach the laptop:
+       - over USB:        http://127.0.0.1:8000  (adb reverse tcp:8000 tcp:8000)
+       - on the same Wi-Fi or phone hotspot: http://<laptop IP>:8000  (scripts/start-backend-lan.ps1)
+     Android cannot limit this to private IP ranges, so use plain HTTP only on networks you trust.
+     Public links (ngrok, Cloudflare, localhost.run) use HTTPS. Release builds allow HTTPS only. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
